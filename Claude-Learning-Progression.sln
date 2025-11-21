@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Ass 1.2 Control Flow Challenge", "Ass 1.2 Control Flow Challenge", "{CB93EEEB-CF4D-72CF-1678-2E9F7E1A0591}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Number-Guesser", "Ass 1.2 Control Flow Challenge\Number-Guesser\Number-Guesser.csproj", "{7555F978-0C64-368B-2A36-E19B93537C80}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7555F978-0C64-368B-2A36-E19B93537C80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7555F978-0C64-368B-2A36-E19B93537C80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7555F978-0C64-368B-2A36-E19B93537C80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7555F978-0C64-368B-2A36-E19B93537C80}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7555F978-0C64-368B-2A36-E19B93537C80} = {CB93EEEB-CF4D-72CF-1678-2E9F7E1A0591}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {153B7C01-E242-4FEC-9087-AF2C1B5ADD11}
+	EndGlobalSection
+EndGlobal

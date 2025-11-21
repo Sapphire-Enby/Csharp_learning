@@ -1,0 +1,3 @@
+- **Assignment 1.2: Control Flow Challenge**
+- Build a simple number guessing game (if/else, loops, random numbers)
+- Add difficulty levels and score tracking
